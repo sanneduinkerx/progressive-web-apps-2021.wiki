@@ -1,7 +1,7 @@
 **TO DO LIST THIS WEEK:**
 - [X] Get server up and running
 - [X] Use template engine ejs for node application
-- [ ] fetch data from API with node-fetch
+- [X] fetch data from API with node-fetch
 - [X] Read into theory node.js and express, server side rendering with videos and articles
 
 **Plan of action:**
