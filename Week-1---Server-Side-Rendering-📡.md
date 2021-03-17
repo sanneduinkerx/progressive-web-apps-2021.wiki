@@ -38,7 +38,7 @@
 - [X] Try to separate your process from your wiki, you could try using github projects for to-do's, Works like trello 
 - [X] Focus your readme content on your concept 
 - [ ] Try to create modules for your server-functions
-- [ ] in your ejs, you can include the head element in your head partial just like a footer element in your footer (preference)
-- [ ] WAFS client side to get dynamic data -> to server side.
-- [ ] Add previous written CSS and JS from WAFS to this project
-- [ ] Basic tolling with npm script
+- [X] in your ejs, you can include the head element in your head partial just like a footer element in your footer (preference)
+- [X] WAFS client side to get dynamic data -> to server side.
+- [X] Add previous written CSS and JS from WAFS to this project
+- [ ] Basic tooling with npm script
